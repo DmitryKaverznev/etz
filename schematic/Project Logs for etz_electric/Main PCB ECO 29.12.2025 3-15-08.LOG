@@ -1,0 +1,12 @@
+Add Pin To Net: Unknown Pin: Pin DD4-GND
+Added Pin To Net: NetName=Vbat Pin=DD2-Vmot
+Added Pin To Net: NetName=Vbat Pin=DD3-Vmot
+Added Net: Name=Vbat
+Added Pin To Net: NetName=Vin Pin=DD1-5V
+Added Pin To Net: NetName=Vin Pin=DD1-5V
+Added Pin To Net: NetName=Vin Pin=DD2-Vdd
+Added Pin To Net: NetName=Vin Pin=DD3-Vdd
+Added Net: Name=Vin
+Add Class Member: Failed to add class member : Component DD4 LM2596
+Added Rule: Name=Schematic Supply Nets_2
+Added Rule: Name=Schematic Supply Nets_3

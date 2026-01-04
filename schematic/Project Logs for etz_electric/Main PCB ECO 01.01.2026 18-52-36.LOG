@@ -1,0 +1,21 @@
+Change component parameters: Designator = "X3" ("X3"); Footprint = "pls-2,54-3-tht-v"; UniqueID = "\WIIKGMKJ" ("\WIIKGMKJ")
+Change component parameters (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_3"; Value = "Signal"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Change component parameters: Designator = "X5" ("X5"); Footprint = "pls-2,54-3-tht-v"; UniqueID = "\KBKEYNDL" ("\KBKEYNDL")
+Change component parameters (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_3"; Value = "Signal"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=+5V Pin=X3-1
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=+5V Pin=X5-1
+Added Pin To Net: NetName=GND Pin=X5-2
+Added Member To Class: ClassName=?3 Member=Component X3 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X5 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X6 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X8 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-3M (CWF-3)

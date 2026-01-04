@@ -1,0 +1,78 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\dima\Documents\etz_electric\Main.PcbDoc
+Date     : 01.01.2026
+Time     : 21:53:24
+
+Processing Rule : Clearance Constraint (Gap=0.1mm) (All),(All)
+   Violation between Clearance Constraint: (1.8mm < 1.84mm) Between Track (40.68mm,92.075mm)(40.68mm,93.98mm) on Top Layer And Track (43.18mm,93.98mm)(62.281mm,93.98mm) on Top Layer 
+   Violation between Clearance Constraint: (1.811mm < 1.84mm) Between Track (60.909mm,21.438mm)(60.909mm,22.86mm) on Top Layer And Track (63.42mm,22.86mm)(63.42mm,25.349mm) on Top Layer 
+   Violation between Clearance Constraint: (1.8mm < 1.84mm) Between Track (60.909mm,22.86mm)(60.92mm,22.86mm) on Top Layer And Track (63.42mm,22.86mm)(63.42mm,25.349mm) on Top Layer 
+   Violation between Clearance Constraint: (1.76mm < 1.84mm) Between Track (60.96mm,21.438mm)(60.96mm,27.94mm) on Top Layer And Track (63.42mm,22.86mm)(63.42mm,25.349mm) on Top Layer 
+   Violation between Clearance Constraint: (1.76mm < 1.84mm) Between Track (60.96mm,21.438mm)(60.96mm,27.94mm) on Top Layer And Track (63.42mm,25.349mm)(63.5mm,25.429mm) on Top Layer 
+Rule Violations :5
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net +5V Between Pad X1-1(32.98mm,93.98mm) on Multi-Layer And Pad DD1-5V(33.02mm,86.36mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetDD2_A1 Between Pad X3-2(35.52mm,22.86mm) on Multi-Layer And Pad DD2-A1(35.56mm,27.94mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetDD2_A2 Between Pad X3-3(38.02mm,22.86mm) on Multi-Layer And Pad DD2-A2(38.1mm,27.94mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetDD3_A1 Between Pad X7-2(58.42mm,22.86mm) on Multi-Layer And Pad DD3-A1(58.42mm,27.94mm) on Multi-Layer 
+Rule Violations :4
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=0.7mm) (Max=0.7mm) (Preferred=0.7mm) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=0.5mm) (Conductor Width=0.2mm) (Air Gap=0.2mm) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=0.2mm) (All)
+Rule Violations :0
+
+Processing Rule : Minimum Annular Ring (Minimum=0.15mm) (All)
+Rule Violations :0
+
+Processing Rule : Acute Angle Constraint (Minimum=35.000) (OnCopper)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.6mm) (Max=5.9mm) (IsPad)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=0.3mm) (Max=5.9mm) (IsVia)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=0.2mm) (All),(All)
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Pad SB?-1(106.68mm,12.7mm) on Multi-Layer And Pad SB?-1(106.68mm,12.7mm) on Multi-Layer Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Pad SB?-1(140.97mm,6.35mm) on Multi-Layer And Pad SB?-1(140.97mm,6.35mm) on Multi-Layer Pad/Via Touching Holes
+   Violation between Hole To Hole Clearance Constraint: (Collision < 0.2mm) Between Pad SB?-1(168.91mm,6.35mm) on Multi-Layer And Pad SB?-1(168.91mm,6.35mm) on Multi-Layer Pad/Via Touching Holes
+Rule Violations :3
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=0.15mm) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=0.15mm) (Disabled)(IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=0.15mm) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mm) (All)
+Rule Violations :0
+
+Processing Rule : Board Clearance Constraint (Gap=0mm) (NOT (OnLayer('Bottom Overlay') OR OnLayer('Top Overlay')))
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)
+Rule Violations :0
+
+
+Violations Detected : 12
+Waived Violations : 0
+Time Elapsed        : 00:00:01

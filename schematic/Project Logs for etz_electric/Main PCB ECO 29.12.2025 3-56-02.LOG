@@ -1,0 +1,10 @@
+Added Component: Designator=DD?(CWF-2)
+Added Component: Designator=DD?(CWF-2)
+Added Component: Designator=DD?(CWF-2)
+Add Pin To Net: Unknown Pin: Pin DD4-GND
+Add Pin To Net: Unknown Pin: Pin DD4-Vin
+Add Pin To Net: Unknown Pin: Pin DD4-VOUT
+Add Class Member: Failed to add class member : Component DD4 LM2596
+Added Member To Class: ClassName=?3 Member=Component DD? Buttob
+Added Member To Class: ClassName=?3 Member=Component DD? Buttob
+Added Member To Class: ClassName=?3 Member=Component DD? MG90S

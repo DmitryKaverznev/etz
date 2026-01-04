@@ -1,0 +1,15 @@
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=NetDD1_41 Pin=DD1-41
+Added Pin To Net: NetName=NetDD1_41 Pin=VD?-1
+Added Net: Name=NetDD1_41
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component X? PLS 3

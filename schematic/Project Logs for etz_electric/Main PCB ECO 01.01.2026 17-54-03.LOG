@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=Vin Pin=DD1-Vin
+Removed Pin From Net: NetName=Vin Pin=DD1-Vin
+Removed Pin From Net: NetName=Vin Pin=DD2-Vdd
+Removed Pin From Net: NetName=Vin Pin=DD6-Vdd
+Removed Pin From Net: NetName=Vin Pin=X1-1
+Removed Pin From Net: NetName=Vin Pin=X8-5
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=+5V Pin=DD1-Vin
+Added Pin To Net: NetName=+5V Pin=DD1-Vin
+Added Pin To Net: NetName=+5V Pin=DD2-Vdd
+Added Pin To Net: NetName=+5V Pin=DD6-Vdd
+Added Pin To Net: NetName=+5V Pin=X1-1
+Added Pin To Net: NetName=+5V Pin=X8-5
+Added Net: Name=+5V
+Added Member To Class: ClassName=?3 Member=Component X6 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X7 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-3M (CWF-3)
+Added Rule: Name=Schematic Supply Nets_3

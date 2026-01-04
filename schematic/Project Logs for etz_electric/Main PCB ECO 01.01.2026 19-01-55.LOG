@@ -1,0 +1,67 @@
+Change Component Designator: OldDesignator=DD1 NewDesignator=DD?
+Change Component Designator: OldDesignator=DD2 NewDesignator=DD?
+Change Component Designator: OldDesignator=DD3 NewDesignator=DD?
+Change Component Designator: OldDesignator=DD4 NewDesignator=DD?
+Change Component Designator: OldDesignator=DD5 NewDesignator=DD?
+Change Component Designator: OldDesignator=DD6 NewDesignator=DD?
+Change Component Designator: OldDesignator=R1 NewDesignator=R?
+Change Component Designator: OldDesignator=R2 NewDesignator=R?
+Change Component Designator: OldDesignator=R3 NewDesignator=R?
+Change Component Designator: OldDesignator=R4 NewDesignator=R?
+Change Component Designator: OldDesignator=R5 NewDesignator=R?
+Change Component Designator: OldDesignator=R6 NewDesignator=R?
+Change Component Designator: OldDesignator=R7 NewDesignator=R?
+Change Component Designator: OldDesignator=R8 NewDesignator=R?
+Change Component Designator: OldDesignator=R9 NewDesignator=R?
+Change Component Designator: OldDesignator=VD1 NewDesignator=VD?
+Change Component Designator: OldDesignator=VD2 NewDesignator=VD?
+Change Component Designator: OldDesignator=VD3 NewDesignator=VD?
+Change Component Designator: OldDesignator=X1 NewDesignator=X?
+Change Component Designator: OldDesignator=X2 NewDesignator=X?
+Change Component Designator: OldDesignator=X3 NewDesignator=X?
+Change Component Designator: OldDesignator=X4 NewDesignator=X?
+Change Component Designator: OldDesignator=X5 NewDesignator=X?
+Change Component Designator: OldDesignator=X6 NewDesignator=X?
+Change Component Designator: OldDesignator=X7 NewDesignator=X?
+Change Component Designator: OldDesignator=X8 NewDesignator=X?
+Change Component Designator: OldDesignator=X9 NewDesignator=X?
+Change Component Designator: OldDesignator=X10 NewDesignator=X?
+Change Component Designator: OldDesignator=X11 NewDesignator=X?
+Change Net Name : Old Net Name=NetDD1_3 New Net Name=NetDD?_3
+Change Net Name : Old Net Name=NetDD1_5 New Net Name=NetDD?_5
+Change Net Name : Old Net Name=NetDD1_7 New Net Name=NetDD?_7
+Change Net Name : Old Net Name=NetDD1_9 New Net Name=NetDD?_9
+Change Net Name : Old Net Name=NetDD1_11 New Net Name=NetDD?_11
+Change Net Name : Old Net Name=NetDD1_20 New Net Name=NetDD?_20
+Change Net Name : Old Net Name=NetDD1_21 New Net Name=NetDD?_21
+Change Net Name : Old Net Name=NetDD1_25 New Net Name=NetDD?_25
+Change Net Name : Old Net Name=NetDD1_27 New Net Name=NetDD?_27
+Change Net Name : Old Net Name=NetDD1_29 New Net Name=NetDD?_29
+Change Net Name : Old Net Name=NetDD1_37 New Net Name=NetDD?_37
+Change Net Name : Old Net Name=NetDD1_39 New Net Name=NetDD?_39
+Change Net Name : Old Net Name=NetDD1_41 New Net Name=NetDD?_41
+Change Net Name : Old Net Name=NetDD1_50 New Net Name=NetDD?_50
+Change Net Name : Old Net Name=NetDD1_51 New Net Name=NetDD?_51
+Change Net Name : Old Net Name=NetDD1_52 New Net Name=NetDD?_52
+Change Net Name : Old Net Name=NetDD1_53 New Net Name=NetDD?_53
+Change Net Name : Old Net Name=NetDD1_54 New Net Name=NetDD?_54
+Change Net Name : Old Net Name=NetDD1_56 New Net Name=NetDD?_56
+Change Net Name : Old Net Name=NetDD1_58 New Net Name=NetDD?_58
+Change Net Name : Old Net Name=NetDD1_60 New Net Name=NetDD?_60
+Change Net Name : Old Net Name=NetDD2_A1 New Net Name=NetDD?_A1
+Change Net Name : Old Net Name=NetDD2_A2 New Net Name=NetDD?_A2
+Change Net Name : Old Net Name=NetDD2_B1 New Net Name=NetDD?_B1
+Change Net Name : Old Net Name=NetDD2_B2 New Net Name=NetDD?_B2
+Change Net Name : Old Net Name=NetDD3_2 New Net Name=NetDD?_2
+Change Net Name : Old Net Name=NetDD4_2 New Net Name=NetDD?_2
+Change Net Name : Old Net Name=NetDD5_2 New Net Name=NetDD?_2
+Change Net Name : Old Net Name=NetDD6_A1 New Net Name=NetDD?_A1
+Change Net Name : Old Net Name=NetDD6_A2 New Net Name=NetDD?_A2
+Change Net Name : Old Net Name=NetDD6_B1 New Net Name=NetDD?_B1
+Change Net Name : Old Net Name=NetDD6_B2 New Net Name=NetDD?_B2
+Change Net Name : Old Net Name=NetR7_1 New Net Name=NetR?_1
+Change Net Name : Old Net Name=NetR8_1 New Net Name=NetR?_1
+Change Net Name : Old Net Name=NetR9_1 New Net Name=NetR?_1
+Added Pin To Net: NetName=NetDD?_RST Pin=DD?-RST
+Added Net: Name=NetDD?_RST
+Add Net: Net with name "NetDD?_RST" already exists

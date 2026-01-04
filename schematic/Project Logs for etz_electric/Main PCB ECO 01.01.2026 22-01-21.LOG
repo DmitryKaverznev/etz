@@ -1,0 +1,22 @@
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=SB? NewDesignator=SB1
+Change Component Designator: OldDesignator=SB? NewDesignator=SB2
+Change Component Designator: OldDesignator=SB? NewDesignator=SB3
+Change Component Designator: OldDesignator=VD? NewDesignator=VD1
+Change Component Designator: OldDesignator=VD? NewDesignator=VD2
+Change Component Designator: OldDesignator=VD? NewDesignator=VD3
+Change Component Designator: OldDesignator=X? NewDesignator=X4
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Member To Class: ClassName=?3 Member=Component R1 1?
+Added Member To Class: ClassName=?3 Member=Component R3 100
+Added Member To Class: ClassName=?3 Member=Component R4 1?
+Added Member To Class: ClassName=?3 Member=Component R5 10?
+Added Member To Class: ClassName=?3 Member=Component SB1 Button
+Added Member To Class: ClassName=?3 Member=Component SB3 Button
+Added Member To Class: ClassName=?3 Member=Component VD2 Name
+Added Member To Class: ClassName=?3 Member=Component VD3 Name

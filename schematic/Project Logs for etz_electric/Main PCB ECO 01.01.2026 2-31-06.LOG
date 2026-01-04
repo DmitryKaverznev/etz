@@ -1,0 +1,4 @@
+Added Component: Designator=DD?(Button)
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Member To Class: ClassName=?3 Member=Component DD? Button

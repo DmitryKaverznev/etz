@@ -1,0 +1,5 @@
+Added Component: Designator=DD5(CWF-2)
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=Vin Pin=DD5-1
+Added Member To Class: ClassName=?3 Member=Component DD5 Buttob

@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=Vin Pin=X?-1
+Removed Pin From Net: NetName=GND Pin=X?-2
+Change Component Designator: OldDesignator=X? NewDesignator=X1
+Change Component Designator: OldDesignator=X? NewDesignator=X2
+Change Component Designator: OldDesignator=X? NewDesignator=X3
+Change component parameters: Designator = "X?" ("X?"); Footprint = "CWF-3"; UniqueID = "\SNWUZPLN" ("\SNWUZPLN")
+Change component parameters (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Vin Pin=DD2-5V
+Added Pin To Net: NetName=Vin Pin=DD2-5V
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=Vin Pin=X3-2
+Added Pin To Net: NetName=GND Pin=X3-3
+Added Member To Class: ClassName=?3 Member=Component X1 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X2 DS1069-4M (CWF-4)

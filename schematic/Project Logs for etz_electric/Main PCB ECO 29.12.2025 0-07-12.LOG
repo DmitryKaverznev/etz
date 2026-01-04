@@ -1,0 +1,64 @@
+Added Component: Designator=DD1(Arduino Mega Pro Mini)
+Added Component: Designator=DD2(A4988)
+Added Component: Designator=DD3(A4988)
+Added Pin To Net: NetName=NetDD1_0 Pin=DD1-0
+Added Pin To Net: NetName=NetDD1_0 Pin=DD2-Vdd
+Added Net: Name=NetDD1_0
+Added Pin To Net: NetName=NetDD1_3 Pin=DD1-3
+Added Pin To Net: NetName=NetDD1_3 Pin=DD3-STEP
+Added Net: Name=NetDD1_3
+Added Pin To Net: NetName=NetDD1_5 Pin=DD1-5
+Added Pin To Net: NetName=NetDD1_5 Pin=DD3-DIR
+Added Net: Name=NetDD1_5
+Added Pin To Net: NetName=NetDD1_6 Pin=DD1-6
+Added Pin To Net: NetName=NetDD1_6 Pin=DD2-RST
+Added Net: Name=NetDD1_6
+Added Pin To Net: NetName=NetDD1_7 Pin=DD1-7
+Added Net: Name=NetDD1_7
+Added Pin To Net: NetName=NetDD1_15 Pin=DD1-15
+Added Pin To Net: NetName=NetDD1_15 Pin=DD2-GND
+Added Pin To Net: NetName=NetDD1_15 Pin=DD2-GND
+Added Net: Name=NetDD1_15
+Added Pin To Net: NetName=NetDD1_16 Pin=DD1-16
+Added Pin To Net: NetName=NetDD1_16 Pin=DD2-EN
+Added Net: Name=NetDD1_16
+Added Pin To Net: NetName=NetDD1_17 Pin=DD1-17
+Added Pin To Net: NetName=NetDD1_17 Pin=DD2-MS3
+Added Net: Name=NetDD1_17
+Added Pin To Net: NetName=NetDD1_18 Pin=DD1-18
+Added Pin To Net: NetName=NetDD1_18 Pin=DD2-MS2
+Added Net: Name=NetDD1_18
+Added Pin To Net: NetName=NetDD1_19 Pin=DD1-19
+Added Pin To Net: NetName=NetDD1_19 Pin=DD2-MS1
+Added Net: Name=NetDD1_19
+Added Pin To Net: NetName=NetDD1_20 Pin=DD1-20
+Added Pin To Net: NetName=NetDD1_20 Pin=DD2-STEP
+Added Net: Name=NetDD1_20
+Added Pin To Net: NetName=NetDD1_21 Pin=DD1-21
+Added Pin To Net: NetName=NetDD1_21 Pin=DD2-DIR
+Added Net: Name=NetDD1_21
+Added Pin To Net: NetName=NetDD1_42 Pin=DD1-42
+Added Pin To Net: NetName=NetDD1_42 Pin=DD3-RST
+Added Net: Name=NetDD1_42
+Added Pin To Net: NetName=NetDD1_43 Pin=DD1-43
+Added Pin To Net: NetName=NetDD1_43 Pin=DD3-EN
+Added Net: Name=NetDD1_43
+Added Pin To Net: NetName=NetDD1_45 Pin=DD1-45
+Added Pin To Net: NetName=NetDD1_45 Pin=DD3-MS3
+Added Net: Name=NetDD1_45
+Added Pin To Net: NetName=NetDD1_46 Pin=DD1-46
+Added Pin To Net: NetName=NetDD1_46 Pin=DD3-MS2
+Added Net: Name=NetDD1_46
+Added Pin To Net: NetName=NetDD1_47 Pin=DD1-47
+Added Pin To Net: NetName=NetDD1_47 Pin=DD3-MS1
+Added Net: Name=NetDD1_47
+Added Pin To Net: NetName=NetDD1_54 Pin=DD1-54
+Added Net: Name=NetDD1_54
+Added Pin To Net: NetName=NetDD1_55 Pin=DD1-55
+Added Pin To Net: NetName=NetDD1_55 Pin=DD3-GND
+Added Pin To Net: NetName=NetDD1_55 Pin=DD3-GND
+Added Net: Name=NetDD1_55
+Added Pin To Net: NetName=NetDD1_56 Pin=DD1-56
+Added Pin To Net: NetName=NetDD1_56 Pin=DD3-Vdd
+Added Net: Name=NetDD1_56
+Added Class: Name=?3

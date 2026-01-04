@@ -1,0 +1,93 @@
+Change Component Designator: OldDesignator=DD? NewDesignator=DD1
+Change Component Designator: OldDesignator=DD? NewDesignator=DD2
+Change Component Designator: OldDesignator=DD? NewDesignator=DD3
+Change Component Designator: OldDesignator=DD? NewDesignator=DD4
+Change Component Designator: OldDesignator=DD? NewDesignator=DD5
+Change Component Designator: OldDesignator=DD? NewDesignator=DD6
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=R? NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R5
+Change Component Designator: OldDesignator=R? NewDesignator=R6
+Change Component Designator: OldDesignator=R? NewDesignator=R7
+Change Component Designator: OldDesignator=R? NewDesignator=R8
+Change Component Designator: OldDesignator=R? NewDesignator=R9
+Change Component Designator: OldDesignator=VD? NewDesignator=VD1
+Change Component Designator: OldDesignator=VD? NewDesignator=VD2
+Change Component Designator: OldDesignator=VD? NewDesignator=VD3
+Change Component Designator: OldDesignator=X? NewDesignator=X1
+Change Component Designator: OldDesignator=X? NewDesignator=X2
+Change Component Designator: OldDesignator=X? NewDesignator=X3
+Change Component Designator: OldDesignator=X? NewDesignator=X4
+Change Component Designator: OldDesignator=X? NewDesignator=X5
+Change Component Designator: OldDesignator=X? NewDesignator=X6
+Change Component Designator: OldDesignator=X? NewDesignator=X7
+Change Component Designator: OldDesignator=X? NewDesignator=X8
+Change Component Designator: OldDesignator=X? NewDesignator=X9
+Change Component Designator: OldDesignator=X? NewDesignator=X10
+Change Component Designator: OldDesignator=X? NewDesignator=X11
+Change Net Name : Old Net Name=NetDD?_2 New Net Name=NetDD3_2
+Change Net Name : Old Net Name=NetDD?_2 New Net Name=NetDD4_2
+Change Net Name : Old Net Name=NetDD?_2 New Net Name=NetDD5_2
+Change Net Name : Old Net Name=NetDD?_3 New Net Name=NetDD1_3
+Change Net Name : Old Net Name=NetDD?_5 New Net Name=NetDD1_5
+Change Net Name : Old Net Name=NetDD?_7 New Net Name=NetDD1_7
+Change Net Name : Old Net Name=NetDD?_9 New Net Name=NetDD1_9
+Change Net Name : Old Net Name=NetDD?_11 New Net Name=NetDD1_11
+Change Net Name : Old Net Name=NetDD?_20 New Net Name=NetDD1_20
+Change Net Name : Old Net Name=NetDD?_21 New Net Name=NetDD1_21
+Change Net Name : Old Net Name=NetDD?_25 New Net Name=NetDD1_25
+Change Net Name : Old Net Name=NetDD?_27 New Net Name=NetDD1_27
+Change Net Name : Old Net Name=NetDD?_29 New Net Name=NetDD1_29
+Change Net Name : Old Net Name=NetDD?_37 New Net Name=NetDD1_37
+Change Net Name : Old Net Name=NetDD?_39 New Net Name=NetDD1_39
+Change Net Name : Old Net Name=NetDD?_41 New Net Name=NetDD1_41
+Change Net Name : Old Net Name=NetDD?_50 New Net Name=NetDD1_50
+Change Net Name : Old Net Name=NetDD?_51 New Net Name=NetDD1_51
+Change Net Name : Old Net Name=NetDD?_52 New Net Name=NetDD1_52
+Change Net Name : Old Net Name=NetDD?_53 New Net Name=NetDD1_53
+Change Net Name : Old Net Name=NetDD?_54 New Net Name=NetDD1_54
+Change Net Name : Old Net Name=NetDD?_56 New Net Name=NetDD1_56
+Change Net Name : Old Net Name=NetDD?_58 New Net Name=NetDD1_58
+Change Net Name : Old Net Name=NetDD?_60 New Net Name=NetDD1_60
+Change Net Name : Old Net Name=NetDD?_A1 New Net Name=NetDD2_A1
+Change Net Name : Old Net Name=NetDD?_A1 New Net Name=NetDD6_A1
+Change Net Name : Old Net Name=NetDD?_A2 New Net Name=NetDD2_A2
+Change Net Name : Old Net Name=NetDD?_A2 New Net Name=NetDD6_A2
+Change Net Name : Old Net Name=NetDD?_B1 New Net Name=NetDD2_B1
+Change Net Name : Old Net Name=NetDD?_B1 New Net Name=NetDD6_B1
+Change Net Name : Old Net Name=NetDD?_B2 New Net Name=NetDD2_B2
+Change Net Name : Old Net Name=NetDD?_B2 New Net Name=NetDD6_B2
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR7_1
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR8_1
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR9_1
+Added Pin To Net: NetName=NetDD2_RST Pin=DD2-RST
+Added Net: Name=NetDD2_RST
+Added Pin To Net: NetName=NetDD6_RST Pin=DD6-RST
+Added Net: Name=NetDD6_RST
+Added Member To Class: ClassName=?3 Member=Component DD1 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD2 A4988
+Added Member To Class: ClassName=?3 Member=Component DD3 Button
+Added Member To Class: ClassName=?3 Member=Component DD4 Button
+Added Member To Class: ClassName=?3 Member=Component DD5 Button
+Added Member To Class: ClassName=?3 Member=Component R2 100
+Added Member To Class: ClassName=?3 Member=Component R3 100
+Added Member To Class: ClassName=?3 Member=Component R4 10?
+Added Member To Class: ClassName=?3 Member=Component R5 10?
+Added Member To Class: ClassName=?3 Member=Component R6 10?
+Added Member To Class: ClassName=?3 Member=Component R7 1?
+Added Member To Class: ClassName=?3 Member=Component R8 1?
+Added Member To Class: ClassName=?3 Member=Component R9 1?
+Added Member To Class: ClassName=?3 Member=Component VD2 Name
+Added Member To Class: ClassName=?3 Member=Component VD3 Name
+Added Member To Class: ClassName=?3 Member=Component X1 DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X2 DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X3 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X4 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X5 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X6 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X7 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X8 DS1069-6M (CWF-6)
+Added Member To Class: ClassName=?3 Member=Component X10 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X11 PLS 3

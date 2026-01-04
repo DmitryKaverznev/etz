@@ -1,0 +1,8 @@
+Added Pin To Net: NetName=GND Pin=DD1-GND
+Added Pin To Net: NetName=GND Pin=DD1-GND
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=GND Pin=DD3-GND
+Added Pin To Net: NetName=GND Pin=DD3-GND
+Added Net: Name=GND
+Added Rule: Name=Schematic Supply Nets

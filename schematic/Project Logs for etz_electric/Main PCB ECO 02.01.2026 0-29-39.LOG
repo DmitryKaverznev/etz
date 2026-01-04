@@ -1,0 +1,11 @@
+Removed Member From Class: ClassName=?3 Member=R?
+Change Component Designator: OldDesignator=R6 NewDesignator=R7
+Change Component Designator: OldDesignator=R7 NewDesignator=R8
+Change Component Designator: OldDesignator=R? NewDesignator=R6
+Change Component Designator: OldDesignator=R? NewDesignator=R9
+Change Component Designator: OldDesignator=SB? NewDesignator=SB3
+Add Pin To Net: Unknown Pin: Pin DD1-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR6_1
+Added Member To Class: ClassName=?3 Member=Component R8 10?
+Added Member To Class: ClassName=?3 Member=Component R9 10?

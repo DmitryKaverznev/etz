@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=NetDD2_54 Pin=DD2-54
+Added Pin To Net: NetName=NetDD2_54 Pin=DD3-DIR
+Added Net: Name=NetDD2_54
+Added Pin To Net: NetName=NetDD2_55 Pin=DD2-55
+Added Pin To Net: NetName=NetDD2_55 Pin=DD3-STEP
+Added Net: Name=NetDD2_55

@@ -1,0 +1,8 @@
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_56 Pin=DD2-56
+Added Pin To Net: NetName=NetDD2_56 Pin=DD4-DIR
+Added Net: Name=NetDD2_56
+Added Pin To Net: NetName=NetDD2_57 Pin=DD2-57
+Added Pin To Net: NetName=NetDD2_57 Pin=DD4-STEP
+Added Net: Name=NetDD2_57

@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=GND Pin=DD1-60
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=GND Pin=DD6-STEP
+Added Pin To Net: NetName=+5V Pin=DD6-Vdd
+Added Pin To Net: NetName=+5V Pin=X4-4
+Added Pin To Net: NetName=+5V Pin=X9-5
+Added Pin To Net: NetName=+5V Pin=X11-1
+Added Pin To Net: NetName=+5V Pin=X12-1

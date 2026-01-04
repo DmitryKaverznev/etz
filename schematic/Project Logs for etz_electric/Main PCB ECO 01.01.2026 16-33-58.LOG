@@ -1,0 +1,40 @@
+Added Component: Designator=R2(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R3(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=VD2(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD3(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=GND Pin=R2-2
+Added Pin To Net: NetName=GND Pin=R3-2
+Added Pin To Net: NetName=NetDD1_3 Pin=DD1-3
+Added Pin To Net: NetName=NetDD1_3 Pin=VD2-1
+Added Net: Name=NetDD1_3
+Added Pin To Net: NetName=NetDD1_11 Pin=DD1-11
+Added Pin To Net: NetName=NetDD1_11 Pin=VD3-1
+Added Net: Name=NetDD1_11
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=VD2-2
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=VD3-2
+Added Net: Name=NetR3_1
+Added Member To Class: ClassName=?3 Member=Component DD1 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD6 A4988
+Added Member To Class: ClassName=?3 Member=Component R2 1?
+Added Member To Class: ClassName=?3 Member=Component R3 1?
+Added Member To Class: ClassName=?3 Member=Component VD2 Name
+Added Member To Class: ClassName=?3 Member=Component VD3 Name
+Added Member To Class: ClassName=?3 Member=Component X3 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X5 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X8 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-6M (CWF-6)

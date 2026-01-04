@@ -1,0 +1,16 @@
+Removed Member From Class: ClassName=?3 Member=DD?
+Change Component Designator: OldDesignator=DD1 NewDesignator=DD2
+Change Component Designator: OldDesignator=DD2 NewDesignator=DD3
+Change Component Designator: OldDesignator=DD3 NewDesignator=DD4
+Change Component Designator: OldDesignator=DD? NewDesignator=DD5
+Change Component Designator: OldDesignator=DD? NewDesignator=DD7
+Added Component: Designator=DD6(CWF-2)
+Added Component: Designator=DD8(CWF-2)
+Add Pin To Net: Unknown Pin: Pin DD1-GND
+Add Pin To Net: Unknown Pin: Pin DD1-Vin
+Add Pin To Net: Unknown Pin: Pin DD1-VOUT
+Added Member To Class: ClassName=?3 Member=Component DD4 A4988
+Added Member To Class: ClassName=?3 Member=Component DD5 Buttob
+Added Member To Class: ClassName=?3 Member=Component DD6 Button
+Added Member To Class: ClassName=?3 Member=Component DD7 MG90S
+Added Member To Class: ClassName=?3 Member=Component DD8 Button

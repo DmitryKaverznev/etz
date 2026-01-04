@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=DD6 Old Footprint=CWF-2 New Footprint=Button
+Change Component Footprint: Designator=DD8 Old Footprint=CWF-2 New Footprint=Button
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP

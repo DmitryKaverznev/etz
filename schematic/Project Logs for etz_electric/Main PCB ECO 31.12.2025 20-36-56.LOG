@@ -1,0 +1,21 @@
+Added Component: Designator=X?(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Component: Designator=X?(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=GND Pin=X?-3
+Added Pin To Net: NetName=GND Pin=X?-3
+Added Pin To Net: NetName=NetX?_2 Pin=X?-2
+Added Pin To Net: NetName=NetX?_2 Pin=X?-2
+Added Net: Name=NetX?_2
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-6M (CWF-6)

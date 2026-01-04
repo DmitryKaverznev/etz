@@ -1,0 +1,7 @@
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_58 Pin=DD2-58
+Added Pin To Net: NetName=NetDD2_58 Pin=DD4-DIR
+Added Net: Name=NetDD2_58
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-6M (CWF-6)

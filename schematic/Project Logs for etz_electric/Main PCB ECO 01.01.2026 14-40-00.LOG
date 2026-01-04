@@ -1,0 +1,17 @@
+Added Component: Designator=X9(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "SDA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "SCL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=Vin Pin=X9-3
+Added Pin To Net: NetName=GND Pin=X9-4
+Added Pin To Net: NetName=NetDD2_20 Pin=DD2-20
+Added Pin To Net: NetName=NetDD2_20 Pin=X9-1
+Added Net: Name=NetDD2_20
+Added Pin To Net: NetName=NetDD2_21 Pin=DD2-21
+Added Pin To Net: NetName=NetDD2_21 Pin=X9-2
+Added Net: Name=NetDD2_21
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-4M (CWF-4)

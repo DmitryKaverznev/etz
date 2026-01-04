@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=Vin Pin=DD7-2
+Removed Pin From Net: NetName=GND Pin=DD7-3
+Removed Member From Class: ClassName=?3 Member=DD7
+Added Component: Designator=X?(MW-3M)
+Add component (AddParameter): Name = "Contact_1"; Value = "Contact_1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Contact_2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Contact_3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1066-03M (MW-3M)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD1-GND
+Add Pin To Net: Unknown Pin: Pin DD1-Vin
+Add Pin To Net: Unknown Pin: Pin DD1-VOUT
+Add Class Member: Failed to add class member : Component DD1 LM2596
+Added Member To Class: ClassName=?3 Member=Component DD2 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD3 A4988
+Added Member To Class: ClassName=?3 Member=Component X? DS1066-03M (MW-3M)

@@ -1,0 +1,3 @@
+Change Component Footprint: Designator=X4 Old Footprint=PLS-6 New Footprint=pls-2,54-4-tht-v
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP

@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=Vin Pin=DD1-5V
+Removed Pin From Net: NetName=Vin Pin=DD1-5V
+Removed Pin From Net: NetName=GND Pin=DD1-GND
+Removed Pin From Net: NetName=GND Pin=DD1-GND
+Added Component: Designator=S?(it-1187)
+Add component (AddParameter): Name = "Name"; Value = "IT-1187"; VariantName = "[No Variations]"
+Added Component: Designator=S?(it-1187)
+Add component (AddParameter): Name = "Name"; Value = "IT-1187"; VariantName = "[No Variations]"
+Added Component: Designator=S?(it-1187)
+Add component (AddParameter): Name = "Name"; Value = "IT-1187"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=DD1-3.3V
+Added Pin To Net: NetName=GND Pin=DD1-3.3V
+Added Pin To Net: NetName=Vin Pin=DD1-Vin
+Added Pin To Net: NetName=Vin Pin=DD1-Vin
+Add Pin To Net: Unknown Pin: Pin DD4-GND
+Add Pin To Net: Unknown Pin: Pin DD4-Vin
+Add Pin To Net: Unknown Pin: Pin DD4-VOUT
+Add Class Member: Failed to add class member : Component DD4 LM2596
+Added Member To Class: ClassName=?3 Member=Component S? IT-1187
+Added Member To Class: ClassName=?3 Member=Component S? IT-1187
+Added Member To Class: ClassName=?3 Member=Component S? IT-1187

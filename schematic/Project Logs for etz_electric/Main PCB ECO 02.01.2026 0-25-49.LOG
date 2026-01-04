@@ -1,0 +1,30 @@
+Added Component: Designator=R?(R0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Added Component: Designator=R?(R0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-0710KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10?"; VariantName = "[No Variations]"
+Added Component: Designator=SB?(Button)
+Add Pin To Net: Unknown Pin: Pin DD1-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=GND Pin=R?-2
+Added Pin To Net: NetName=+5V Pin=SB?-1
+Added Pin To Net: NetName=+5V Pin=SB?-1
+Added Pin To Net: NetName=+5V Pin=SB?-1
+Added Pin To Net: NetName=+5V Pin=SB?-1
+Added Pin To Net: NetName=NetDD2_30 Pin=DD2-30
+Added Pin To Net: NetName=NetDD2_30 Pin=R?-2
+Added Net: Name=NetDD2_30
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=SB?-2
+Added Pin To Net: NetName=NetR?_1 Pin=SB?-2
+Added Pin To Net: NetName=NetR?_1 Pin=SB?-2
+Added Net: Name=NetR?_1
+Added Member To Class: ClassName=?3 Member=Component R? 100
+Added Member To Class: ClassName=?3 Member=Component R? 10?
+Added Member To Class: ClassName=?3 Member=Component SB? Button

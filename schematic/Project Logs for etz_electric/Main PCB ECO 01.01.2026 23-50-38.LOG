@@ -1,0 +1,59 @@
+Removed Member From Class: ClassName=?3 Member=X?
+Change Component Designator: OldDesignator=DD1 NewDesignator=DD2
+Change Component Designator: OldDesignator=DD2 NewDesignator=DD1
+Change Component Designator: OldDesignator=R3 NewDesignator=R4
+Change Component Designator: OldDesignator=R? NewDesignator=R1
+Change Component Designator: OldDesignator=R? NewDesignator=R2
+Change Component Designator: OldDesignator=R? NewDesignator=R3
+Change Component Designator: OldDesignator=VD? NewDesignator=VD1
+Change Component Designator: OldDesignator=VD? NewDesignator=VD2
+Change Component Designator: OldDesignator=VD? NewDesignator=VD3
+Change Component Designator: OldDesignator=X2 NewDesignator=X4
+Change Component Designator: OldDesignator=X3 NewDesignator=X2
+Change Component Designator: OldDesignator=X4 NewDesignator=X9
+Change Component Designator: OldDesignator=X5 NewDesignator=X11
+Change Component Designator: OldDesignator=X6 NewDesignator=X12
+Change Component Designator: OldDesignator=X8 NewDesignator=X3
+Change Component Designator: OldDesignator=X9 NewDesignator=X10
+Change Component Designator: OldDesignator=X10 NewDesignator=X5
+Change Component Designator: OldDesignator=X? NewDesignator=X6
+Change Component Designator: OldDesignator=X? NewDesignator=X8
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Change Net Name : Old Net Name=NetDD1_9 New Net Name=NetDD2_9
+Change Net Name : Old Net Name=NetDD1_13 New Net Name=NetDD2_13
+Change Net Name : Old Net Name=NetDD1_18 New Net Name=NetDD2_18
+Change Net Name : Old Net Name=NetDD1_19 New Net Name=NetDD2_19
+Change Net Name : Old Net Name=NetDD1_20 New Net Name=NetDD2_20
+Change Net Name : Old Net Name=NetDD1_21 New Net Name=NetDD2_21
+Change Net Name : Old Net Name=NetDD1_29 New Net Name=NetDD2_29
+Change Net Name : Old Net Name=NetDD1_32 New Net Name=NetDD2_32
+Change Net Name : Old Net Name=NetDD1_34 New Net Name=NetDD2_34
+Change Net Name : Old Net Name=NetDD1_39 New Net Name=NetDD2_39
+Change Net Name : Old Net Name=NetDD1_41 New Net Name=NetDD2_41
+Change Net Name : Old Net Name=NetDD1_50 New Net Name=NetDD2_50
+Change Net Name : Old Net Name=NetDD1_51 New Net Name=NetDD2_51
+Change Net Name : Old Net Name=NetDD1_52 New Net Name=NetDD2_52
+Change Net Name : Old Net Name=NetDD1_53 New Net Name=NetDD2_53
+Change Net Name : Old Net Name=NetDD1_54 New Net Name=NetDD1_STEP
+Change Net Name : Old Net Name=NetDD1_55 New Net Name=NetDD1_DIR
+Change Net Name : Old Net Name=NetDD1_64 New Net Name=NetDD2_64
+Change Net Name : Old Net Name=NetDD1_66 New Net Name=NetDD2_66
+Change Net Name : Old Net Name=NetDD2_A1 New Net Name=NetDD1_A1
+Change Net Name : Old Net Name=NetDD2_A2 New Net Name=NetDD1_A2
+Change Net Name : Old Net Name=NetDD2_B1 New Net Name=NetDD1_B1
+Change Net Name : Old Net Name=NetDD2_B2 New Net Name=NetDD1_B2
+Change Net Name : Old Net Name=NetR?_1 New Net Name=NetR1_1
+Added Pin To Net: NetName=NetDD1_RST Pin=DD1-RST
+Added Net: Name=NetDD1_RST
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=NetR2_1 Pin=VD2-2
+Added Net: Name=NetR2_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Pin To Net: NetName=NetR3_1 Pin=VD3-2
+Added Net: Name=NetR3_1
+Added Member To Class: ClassName=?3 Member=Component R1 1?
+Added Member To Class: ClassName=?3 Member=Component R4 100
+Added Member To Class: ClassName=?3 Member=Component VD1 Name
+Added Member To Class: ClassName=?3 Member=Component VD3 Name
+Added Member To Class: ClassName=?3 Member=Component X11 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X12 DS1069-3M (CWF-3)

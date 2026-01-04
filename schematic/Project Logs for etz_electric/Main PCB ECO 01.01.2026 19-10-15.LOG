@@ -1,0 +1,29 @@
+Change Component Designator: OldDesignator=X4 NewDesignator=X5
+Change Component Designator: OldDesignator=X5 NewDesignator=X6
+Change Component Designator: OldDesignator=X6 NewDesignator=X7
+Change Component Designator: OldDesignator=X7 NewDesignator=X8
+Change Component Designator: OldDesignator=X8 NewDesignator=X9
+Change Component Designator: OldDesignator=X9 NewDesignator=X10
+Change Component Designator: OldDesignator=X10 NewDesignator=X11
+Change Component Designator: OldDesignator=X11 NewDesignator=X12
+Added Component: Designator=X4(PLS-6)
+Add component (AddParameter): Name = "Contact_1"; Value = "TX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "RX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS-4 (DS1021-1x4)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=+5V Pin=X4-3
+Added Pin To Net: NetName=GND Pin=X4-4
+Added Pin To Net: NetName=NetDD1_14 Pin=DD1-14
+Added Pin To Net: NetName=NetDD1_14 Pin=X4-2
+Added Net: Name=NetDD1_14
+Added Pin To Net: NetName=NetDD1_15 Pin=DD1-15
+Added Pin To Net: NetName=NetDD1_15 Pin=X4-1
+Added Net: Name=NetDD1_15
+Added Member To Class: ClassName=?3 Member=Component DD6 A4988
+Added Member To Class: ClassName=?3 Member=Component R1 100
+Added Member To Class: ClassName=?3 Member=Component VD1 Name
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-6M (CWF-6)
+Added Member To Class: ClassName=?3 Member=Component X12 PLS 3

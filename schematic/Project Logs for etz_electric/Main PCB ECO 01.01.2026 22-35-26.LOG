@@ -1,0 +1,9 @@
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=+5V Pin=X11-1
+Added Pin To Net: NetName=GND Pin=X11-2
+Added Pin To Net: NetName=+5V Pin=X12-1
+Added Pin To Net: NetName=GND Pin=X12-2
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2

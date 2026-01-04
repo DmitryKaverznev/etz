@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=NetDD2_39 Pin=X7-1
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_39 Pin=X6-1
+Added Pin To Net: NetName=NetDD2_37 Pin=DD2-37
+Added Pin To Net: NetName=NetDD2_37 Pin=X7-1
+Added Net: Name=NetDD2_37

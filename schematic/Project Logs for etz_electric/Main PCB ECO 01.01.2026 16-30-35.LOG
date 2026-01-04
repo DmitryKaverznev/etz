@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=NetDD2_58 Pin=DD4-STEP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_60 Pin=DD2-60
+Added Pin To Net: NetName=NetDD2_60 Pin=DD4-STEP
+Added Net: Name=NetDD2_60
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name

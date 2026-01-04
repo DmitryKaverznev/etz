@@ -1,0 +1,164 @@
+Added Component: Designator=DD1(Arduino Mega Pro Mini)
+Added Component: Designator=DD2(A4988)
+Added Component: Designator=DD3(A4988)
+Added Component: Designator=R?(R0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Added Component: Designator=R?(R0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-0710KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=SB?(Button)
+Added Component: Designator=SB?(Button)
+Added Component: Designator=SB?(Button)
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=X1(CWF-2)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-2M (CWF-2)"; VariantName = "[No Variations]"
+Added Component: Designator=X2(CWF-2)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vbat"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-2M (CWF-2)"; VariantName = "[No Variations]"
+Added Component: Designator=X3(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "B1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "A1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "A2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "B2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Added Component: Designator=X5(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "SDA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "SCL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Added Component: Designator=X6(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Component: Designator=X7(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "A1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "A2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "B1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "B2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Added Component: Designator=X8(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Component: Designator=X9(CWF-6)
+Add component (AddParameter): Name = "Contact_1"; Value = "CSN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "CLK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "MOSI"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "MISO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_5"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_6"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-6M (CWF-6)"; VariantName = "[No Variations]"
+Added Component: Designator=X10(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Component: Designator=X11(pls-2,54-3-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Added Component: Designator=X12(pls-2,54-3-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Added Component: Designator=X?(pls-2,54-4-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "TX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "RX"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS-4 (DS1021-1x4)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5V Pin=DD1-5V
+Added Pin To Net: NetName=+5V Pin=DD1-5V
+Added Pin To Net: NetName=GND Pin=DD1-GND
+Added Pin To Net: NetName=GND Pin=DD1-GND
+Added Pin To Net: NetName=NetDD2_A1 Pin=DD2-A1
+Added Pin To Net: NetName=NetDD2_A2 Pin=DD2-A2
+Added Pin To Net: NetName=NetDD2_B1 Pin=DD2-B1
+Added Pin To Net: NetName=NetDD2_B2 Pin=DD2-B2
+Added Pin To Net: NetName=NetDD2_RST Pin=DD2-RST
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Added Pin To Net: NetName=+5V Pin=DD2-Vdd
+Added Pin To Net: NetName=Vbat Pin=DD2-Vmot
+Added Pin To Net: NetName=NetDD3_A1 Pin=DD3-A1
+Added Pin To Net: NetName=NetDD3_A2 Pin=DD3-A2
+Added Pin To Net: NetName=NetDD3_B1 Pin=DD3-B1
+Added Pin To Net: NetName=NetDD3_B2 Pin=DD3-B2
+Added Pin To Net: NetName=NetDD3_RST Pin=DD3-RST
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=+5V Pin=DD3-Vdd
+Added Pin To Net: NetName=Vbat Pin=DD3-Vmot
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=VD?-2
+Added Pin To Net: NetName=+5V Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=Vbat Pin=X2-1
+Added Pin To Net: NetName=GND Pin=X2-2
+Added Pin To Net: NetName=NetDD2_B1 Pin=X3-1
+Added Pin To Net: NetName=NetDD2_A1 Pin=X3-2
+Added Pin To Net: NetName=NetDD2_A2 Pin=X3-3
+Added Pin To Net: NetName=NetDD2_B2 Pin=X3-4
+Added Pin To Net: NetName=NetDD3_B1 Pin=X7-1
+Added Pin To Net: NetName=NetDD3_A1 Pin=X7-2
+Added Pin To Net: NetName=NetDD3_A2 Pin=X7-3
+Added Pin To Net: NetName=NetDD3_B2 Pin=X7-4
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Added Member To Class: ClassName=?3 Member=Component DD1 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD2 A4988
+Added Member To Class: ClassName=?3 Member=Component DD3 A4988
+Added Member To Class: ClassName=?3 Member=Component R? 100
+Added Member To Class: ClassName=?3 Member=Component R? 10?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component SB? Button
+Added Member To Class: ClassName=?3 Member=Component SB? Button
+Added Member To Class: ClassName=?3 Member=Component SB? Button
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component X1 DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X2 DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X3 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X5 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X6 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X7 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X8 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-6M (CWF-6)
+Added Member To Class: ClassName=?3 Member=Component X10 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X11 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X12 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X? PLS-4 (DS1021-1x4)

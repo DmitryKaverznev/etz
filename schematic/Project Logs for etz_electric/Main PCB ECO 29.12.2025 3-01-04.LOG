@@ -1,0 +1,9 @@
+Added Component: Designator=DD?(A4988)
+Added Pin To Net: NetName=GND Pin=DD?-GND
+Added Pin To Net: NetName=GND Pin=DD?-GND
+Added Pin To Net: NetName=+5V Pin=DD1-5V
+Added Pin To Net: NetName=+5V Pin=DD1-5V
+Added Net: Name=+5V
+Added Member To Class: ClassName=?3 Member=Component DD? LM2596
+Added Member To Class: ClassName=?3 Member=Component DD? MG90S
+Added Rule: Name=Schematic Supply Nets_1

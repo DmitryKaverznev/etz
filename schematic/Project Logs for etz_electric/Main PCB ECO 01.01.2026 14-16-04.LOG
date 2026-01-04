@@ -1,0 +1,20 @@
+Removed Pin From Net: NetName=NetDD2_29 Pin=DD?-2
+Removed Pin From Net: NetName=NetDD2_29 Pin=DD?-2
+Removed Pin From Net: NetName=NetDD2_29 Pin=DD?-2
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_25 Pin=DD2-25
+Added Pin To Net: NetName=NetDD2_25 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_25 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_25 Pin=DD?-2
+Added Net: Name=NetDD2_25
+Added Pin To Net: NetName=NetDD2_27 Pin=DD2-27
+Added Pin To Net: NetName=NetDD2_27 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_27 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_27 Pin=DD?-2
+Added Net: Name=NetDD2_27
+Added Member To Class: ClassName=?3 Member=Component DD? Button
+Added Member To Class: ClassName=?3 Member=Component DD? Button

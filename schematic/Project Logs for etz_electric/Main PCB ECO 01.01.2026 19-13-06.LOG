@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=+5V Pin=DD6-Vdd
+Removed Pin From Net: NetName=+5V Pin=X4-3
+Removed Pin From Net: NetName=GND Pin=X4-4
+Removed Pin From Net: NetName=+5V Pin=X9-5
+Removed Pin From Net: NetName=+5V Pin=X11-1
+Removed Pin From Net: NetName=+5V Pin=X12-1
+Change component parameters: Designator = "X4" ("X4"); Footprint = "pls-2,54-4-tht-v"; UniqueID = "\SAISTXFS" ("\SAISTXFS")
+Change component parameters (AddParameter): Name = "Contact_1"; Value = "TX"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_2"; Value = "RX"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_4"; Value = "Vin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Name"; Value = "PLS-4 (DS1021-1x4)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=GND Pin=X4-3
+Added Pin To Net: NetName=NetDD6_Vdd Pin=DD6-Vdd
+Added Pin To Net: NetName=NetDD6_Vdd Pin=X4-4
+Added Pin To Net: NetName=NetDD6_Vdd Pin=X9-5
+Added Pin To Net: NetName=NetDD6_Vdd Pin=X11-1
+Added Pin To Net: NetName=NetDD6_Vdd Pin=X12-1
+Added Net: Name=NetDD6_Vdd

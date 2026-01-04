@@ -1,0 +1,13 @@
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=NetDD2_29 Pin=DD2-29
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Pin To Net: NetName=NetDD2_29 Pin=DD?-2
+Added Net: Name=NetDD2_29
+Added Member To Class: ClassName=?3 Member=Component DD? Button
+Added Member To Class: ClassName=?3 Member=Component DD? Button
+Added Member To Class: ClassName=?3 Member=Component DD? Button
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2

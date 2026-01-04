@@ -1,0 +1,6 @@
+Added Component: Designator=S?(it-1187)
+Add component (AddParameter): Name = "Name"; Value = "IT-1187"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Member To Class: ClassName=?3 Member=Component S? IT-1187
+Added Member To Class: ClassName=?3 Member=Component X1 DS1069-4M (CWF-4)

@@ -1,0 +1,17 @@
+Change Component Designator: OldDesignator=X3 NewDesignator=X4
+Change Component Designator: OldDesignator=X4 NewDesignator=X6
+Change Component Designator: OldDesignator=X5 NewDesignator=X7
+Change Component Designator: OldDesignator=X6 NewDesignator=X8
+Change Component Designator: OldDesignator=X7 NewDesignator=X9
+Change Component Designator: OldDesignator=X8 NewDesignator=X10
+Change Component Designator: OldDesignator=X9 NewDesignator=X11
+Change Component Designator: OldDesignator=X? NewDesignator=X3
+Added Component: Designator=X5(pls-2,54-3-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "MISO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "+5?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "SCK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Member To Class: ClassName=?3 Member=Component X10 DS1069-6M (CWF-6)
+Added Member To Class: ClassName=?3 Member=Component X11 DS1069-3M (CWF-3)

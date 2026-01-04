@@ -1,0 +1,9 @@
+Added Pin To Net: NetName=Vin Pin=DD1-5V
+Added Pin To Net: NetName=Vin Pin=DD1-5V
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Added Pin To Net: NetName=Vin Pin=DD2-Vdd
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=Vin Pin=DD6-Vdd
+Added Pin To Net: NetName=Vin Pin=X1-1
+Added Pin To Net: NetName=Vin Pin=X8-5
+Change Net Name : Old Net Name=Vin New Net Name=+5V

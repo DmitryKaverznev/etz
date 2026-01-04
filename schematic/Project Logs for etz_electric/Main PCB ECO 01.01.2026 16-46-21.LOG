@@ -1,0 +1,14 @@
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=NetDD1_51 Pin=DD1-51
+Added Pin To Net: NetName=NetDD1_51 Pin=X9-3
+Added Net: Name=NetDD1_51
+Added Pin To Net: NetName=NetDD1_52 Pin=DD1-52
+Added Pin To Net: NetName=NetDD1_52 Pin=X9-2
+Added Net: Name=NetDD1_52
+Added Member To Class: ClassName=?3 Member=Component DD1 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD6 A4988
+Added Member To Class: ClassName=?3 Member=Component X3 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X5 DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X8 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X9 DS1069-6M (CWF-6)

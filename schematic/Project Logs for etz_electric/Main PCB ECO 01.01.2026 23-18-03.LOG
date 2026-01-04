@@ -1,0 +1,13 @@
+Removed Pin From Net: NetName=+5V Pin=X5-3
+Removed Pin From Net: NetName=GND Pin=X5-4
+Change component parameters: Designator = "X5" ("X5"); Footprint = "CWF-4"; UniqueID = "\RLKNEHSN" ("\RLKNEHSN")
+Change component parameters (AddParameter): Name = "Contact_1"; Value = "SDA"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_2"; Value = "SCL"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_3"; Value = "GND"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Contact_4"; Value = "Vin"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=GND Pin=X5-3
+Added Pin To Net: NetName=+5V Pin=X5-4
+Added Member To Class: ClassName=?3 Member=Component X? PLS 3

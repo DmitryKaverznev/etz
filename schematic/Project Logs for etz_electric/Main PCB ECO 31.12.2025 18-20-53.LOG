@@ -1,0 +1,5 @@
+Removed Pin From Net: NetName=GND Pin=X?-6
+Added Pin To Net: NetName=NetDD3_RST Pin=DD3-RST
+Added Net: Name=NetDD3_RST
+Added Pin To Net: NetName=NetDD4_RST Pin=DD4-RST
+Added Net: Name=NetDD4_RST

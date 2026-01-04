@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=Vin Pin=DD5-1
+Removed Pin From Net: NetName=Vin Pin=DD6-1
+Removed Pin From Net: NetName=Vin Pin=DD6-1
+Removed Pin From Net: NetName=Vin Pin=DD6-1
+Removed Pin From Net: NetName=Vin Pin=DD6-1
+Removed Pin From Net: NetName=Vin Pin=DD8-1
+Removed Pin From Net: NetName=Vin Pin=DD8-1
+Removed Pin From Net: NetName=Vin Pin=DD8-1
+Removed Pin From Net: NetName=Vin Pin=DD8-1
+Removed Member From Class: ClassName=?3 Member=DD5
+Removed Member From Class: ClassName=?3 Member=DD6
+Removed Member From Class: ClassName=?3 Member=DD8
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP

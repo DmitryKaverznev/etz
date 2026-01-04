@@ -1,0 +1,16 @@
+Added Component: Designator=X?(pls-2,54-3-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "MISO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "+5?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "SCK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Added Component: Designator=X?(pls-2,54-3-tht-v)
+Add component (AddParameter): Name = "Contact_1"; Value = "MISO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "+5?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "SCK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "PLS 3"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Member To Class: ClassName=?3 Member=Component R5 10?
+Added Member To Class: ClassName=?3 Member=Component R6 10?
+Added Member To Class: ClassName=?3 Member=Component X? PLS 3
+Added Member To Class: ClassName=?3 Member=Component X? PLS 3

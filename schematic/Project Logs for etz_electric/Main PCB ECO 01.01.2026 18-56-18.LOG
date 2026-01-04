@@ -1,0 +1,7 @@
+Added Pin To Net: NetName=GND Pin=DD1-11
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP
+Added Pin To Net: NetName=GND Pin=X5-3
+Added Pin To Net: NetName=NetDD1_9 Pin=DD1-9
+Added Pin To Net: NetName=NetDD1_9 Pin=X3-3
+Added Net: Name=NetDD1_9

@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=NetDD2_41 Pin=VD1-1
+Removed Member From Class: ClassName=?3 Member=R4
+Removed Member From Class: ClassName=?3 Member=R5
+Removed Member From Class: ClassName=?3 Member=SB1
+Removed Member From Class: ClassName=?3 Member=SB2
+Removed Member From Class: ClassName=?3 Member=SB3
+Added Component: Designator=R?(R0603)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-07100RL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100"; VariantName = "[No Variations]"
+Added Component: Designator=SB?(Button)
+Add Pin To Net: Unknown Pin: Pin DD1-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=NetDD2_41 Pin=VD3-1
+Added Pin To Net: NetName=NetDD2_37 Pin=DD2-37
+Added Pin To Net: NetName=NetDD2_37 Pin=VD1-1
+Added Net: Name=NetDD2_37
+Added Member To Class: ClassName=?3 Member=Component DD2 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component R3 1?
+Added Member To Class: ClassName=?3 Member=Component R? 100
+Added Member To Class: ClassName=?3 Member=Component SB? Button
+Added Member To Class: ClassName=?3 Member=Component VD2 Name
+Added Member To Class: ClassName=?3 Member=Component X3 DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X6 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X8 PLS 3
+Added Member To Class: ClassName=?3 Member=Component X9 PLS-4 (DS1021-1x4)
+Added Member To Class: ClassName=?3 Member=Component X10 DS1069-6M (CWF-6)

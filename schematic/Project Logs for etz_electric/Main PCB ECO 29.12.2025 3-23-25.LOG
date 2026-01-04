@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=GND Pin=DD?-GND
+Removed Pin From Net: NetName=GND Pin=DD?-GND
+Change Component Footprint: Designator=DD? Old Footprint=A4988 New Footprint=CWF-3
+Add Pin To Net: Unknown Pin: Pin DD4-GND
+Add Pin To Net: Unknown Pin: Pin DD4-Vin
+Add Pin To Net: Unknown Pin: Pin DD4-VOUT
+Added Pin To Net: NetName=Vin Pin=DD?-2
+Added Pin To Net: NetName=GND Pin=DD?-3
+Add Class Member: Failed to add class member : Component DD4 LM2596

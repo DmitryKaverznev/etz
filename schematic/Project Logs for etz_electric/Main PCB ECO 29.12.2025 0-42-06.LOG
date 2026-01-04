@@ -1,0 +1,6 @@
+Added Component: Designator=DD1(Arduino Mega Pro Mini)
+Added Component: Designator=DD2(A4988)
+Added Component: Designator=DD3(A4988)
+Added Member To Class: ClassName=?3 Member=Component DD1 Arduino Mega Pro Mini
+Added Member To Class: ClassName=?3 Member=Component DD2 A4988
+Added Member To Class: ClassName=?3 Member=Component DD3 A4988

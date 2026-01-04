@@ -1,0 +1,62 @@
+Removed Pin From Net: NetName=GND Pin=VD1-2
+Removed Pin From Net: NetName=GND Pin=VD2-2
+Removed Pin From Net: NetName=GND Pin=VD3-2
+Removed Member From Class: ClassName=?3 Member=R1
+Removed Member From Class: ClassName=?3 Member=R2
+Removed Member From Class: ClassName=?3 Member=R3
+Removed Member From Class: ClassName=?3 Member=VD1
+Removed Member From Class: ClassName=?3 Member=VD2
+Removed Member From Class: ClassName=?3 Member=VD3
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetDD2_49 Pin=DD2-51
+Added Pin To Net: NetName=NetDD2_49 Pin=DD2-52
+Added Pin To Net: NetName=NetDD2_60 Pin=DD2-61
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=GND Pin=VD?-2
+Added Pin To Net: NetName=GND Pin=VD?-2
+Added Pin To Net: NetName=GND Pin=VD?-2
+Added Pin To Net: NetName=NetDD2_49 Pin=X8-2
+Added Pin To Net: NetName=NetDD2_49 Pin=X8-3
+Added Pin To Net: NetName=NetDD2_3 Pin=DD2-3
+Added Pin To Net: NetName=NetDD2_3 Pin=R?-2
+Added Net: Name=NetDD2_3
+Added Pin To Net: NetName=NetDD2_7 Pin=DD2-7
+Added Pin To Net: NetName=NetDD2_7 Pin=R?-2
+Added Net: Name=NetDD2_7
+Added Pin To Net: NetName=NetDD2_11 Pin=DD2-11
+Added Pin To Net: NetName=NetDD2_11 Pin=R?-2
+Added Net: Name=NetDD2_11
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=VD?-1
+Added Pin To Net: NetName=NetR?_1 Pin=VD?-1
+Added Pin To Net: NetName=NetR?_1 Pin=VD?-1
+Added Net: Name=NetR?_1
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name

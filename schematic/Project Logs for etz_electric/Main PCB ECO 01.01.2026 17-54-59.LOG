@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=+5V Pin=DD1-Vin
+Removed Pin From Net: NetName=+5V Pin=DD1-Vin
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD6-SLP

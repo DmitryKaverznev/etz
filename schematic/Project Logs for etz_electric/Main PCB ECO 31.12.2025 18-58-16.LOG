@@ -1,0 +1,21 @@
+Added Component: Designator=X?(CWF-2)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vbat"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-2M (CWF-2)"; VariantName = "[No Variations]"
+Added Component: Designator=X?(CWF-2)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-2M (CWF-2)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=GND Pin=DD2-GND
+Added Pin To Net: NetName=Vin Pin=DD2-Vin
+Added Pin To Net: NetName=Vin Pin=DD2-Vin
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Add Pin To Net: Unknown Pin: Pin DD4-SLP
+Added Pin To Net: NetName=Vbat Pin=X?-1
+Added Pin To Net: NetName=Vin Pin=X?-1
+Added Pin To Net: NetName=GND Pin=X?-2
+Added Pin To Net: NetName=GND Pin=X?-2
+Added Pin To Net: NetName=GND Pin=X?-6
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-2M (CWF-2)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-6M (CWF-6)

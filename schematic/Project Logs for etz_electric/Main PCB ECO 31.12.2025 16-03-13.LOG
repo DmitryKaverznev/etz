@@ -1,0 +1,50 @@
+Removed Pin From Net: NetName=GND Pin=DD2-3.3V
+Removed Pin From Net: NetName=GND Pin=DD2-3.3V
+Removed Pin From Net: NetName=Vin Pin=DD2-Vin
+Removed Pin From Net: NetName=Vin Pin=DD2-Vin
+Added Component: Designator=X?(CWF-3)
+Add component (AddParameter): Name = "Contact_1"; Value = "Vin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "Signal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-3M (CWF-3)"; VariantName = "[No Variations]"
+Added Component: Designator=X?(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "A1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "A2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "B1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "B2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Added Component: Designator=X?(CWF-4)
+Add component (AddParameter): Name = "Contact_1"; Value = "A1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_2"; Value = "A2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_3"; Value = "B1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Contact_4"; Value = "B2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "DS1069-4M (CWF-4)"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=Vin Pin=X?-1
+Added Pin To Net: NetName=GND Pin=X?-2
+Added Pin To Net: NetName=NetDD3_A1 Pin=DD3-A1
+Added Pin To Net: NetName=NetDD3_A1 Pin=X?-1
+Added Net: Name=NetDD3_A1
+Added Pin To Net: NetName=NetDD3_A2 Pin=DD3-A2
+Added Pin To Net: NetName=NetDD3_A2 Pin=X?-2
+Added Net: Name=NetDD3_A2
+Added Pin To Net: NetName=NetDD3_B1 Pin=DD3-B1
+Added Pin To Net: NetName=NetDD3_B1 Pin=X?-3
+Added Net: Name=NetDD3_B1
+Added Pin To Net: NetName=NetDD3_B2 Pin=DD3-B2
+Added Pin To Net: NetName=NetDD3_B2 Pin=X?-4
+Added Net: Name=NetDD3_B2
+Added Pin To Net: NetName=NetDD4_A1 Pin=DD4-A1
+Added Pin To Net: NetName=NetDD4_A1 Pin=X?-1
+Added Net: Name=NetDD4_A1
+Added Pin To Net: NetName=NetDD4_A2 Pin=DD4-A2
+Added Pin To Net: NetName=NetDD4_A2 Pin=X?-2
+Added Net: Name=NetDD4_A2
+Added Pin To Net: NetName=NetDD4_B1 Pin=DD4-B1
+Added Pin To Net: NetName=NetDD4_B1 Pin=X?-3
+Added Net: Name=NetDD4_B1
+Added Pin To Net: NetName=NetDD4_B2 Pin=DD4-B2
+Added Pin To Net: NetName=NetDD4_B2 Pin=X?-4
+Added Net: Name=NetDD4_B2
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-3M (CWF-3)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-4M (CWF-4)
+Added Member To Class: ClassName=?3 Member=Component X? DS1069-4M (CWF-4)

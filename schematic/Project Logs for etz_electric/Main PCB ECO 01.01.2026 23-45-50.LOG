@@ -1,0 +1,44 @@
+Removed Member From Class: ClassName=?3 Member=R1
+Removed Member From Class: ClassName=?3 Member=R2
+Removed Member From Class: ClassName=?3 Member=R4
+Removed Member From Class: ClassName=?3 Member=VD1
+Removed Member From Class: ClassName=?3 Member=VD2
+Removed Member From Class: ClassName=?3 Member=VD3
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=R?(LED)
+Add component (AddParameter): Name = "Manufacturer"; Value = "YAGEO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Name"; Value = "RC0603FR-071KL"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "1%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1?"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Added Component: Designator=VD?(LED)
+Add component (AddParameter): Name = "Name"; Value = "?????????"; VariantName = "[No Variations]"
+Add Pin To Net: Unknown Pin: Pin DD2-SLP
+Add Pin To Net: Unknown Pin: Pin DD3-SLP
+Added Pin To Net: NetName=NetDD1_29 Pin=DD1-29
+Added Pin To Net: NetName=NetDD1_29 Pin=X6-1
+Added Net: Name=NetDD1_29
+Added Pin To Net: NetName=NetR?_1 Pin=R?-1
+Added Pin To Net: NetName=NetR?_1 Pin=VD?-2
+Added Net: Name=NetR?_1
+Add Net: Net with name "NetR?_1" already exists
+Add Net: Net with name "NetR?_1" already exists
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component R? 1?
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component VD? Name
+Added Member To Class: ClassName=?3 Member=Component X? PLS 3
