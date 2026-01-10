@@ -1,0 +1,4 @@
+CompileFlags:
+  Add:
+    - -I${pio_core_dir}/packages/framework-arduino-avr/libraries/Wire/src
+    - -I.pio/libdeps/megaatmega2560/unity/src
